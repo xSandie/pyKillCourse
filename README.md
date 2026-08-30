@@ -1,3 +1,5 @@
+
+
 # 超星尔雅刷课脚本
 写代码不易，求右上角点个Star (T_T)
 ## 小白如何使用(大概只需要半小时)
@@ -9,6 +11,7 @@
 0. [下载geckodriver](https://pan.baidu.com/s/1UALN7gJGf7kN-o67ffcSyQ)，提取码：kskb，[配置geckodriver](https://blog.csdn.net/hy_696/article/details/80114065)。 
 0. 用记事本打开并修改config.ini
     ```angular2html
+    [account]
     account = 账号（必须是手机号）
     password = 密码
     url = 你登陆并打开到视频播放界面的网址
@@ -45,4 +48,3 @@
 ## BUGS
  - [x] 一定概率进入死循环，初步判断是重播按钮出现的缘故
  - [ ] 当随机验证码弹出时，程序就会崩溃
-
